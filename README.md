@@ -1,6 +1,15 @@
 # Amazon-Store-Recommendation-System
 Built an Amazon Recommendation System using Python, JSON, Conda and Jupyter Notebook. Using my newly learn skills and entering into AI/ML 
-# Amazon Store Recommendation System
+# Structure
+amazon-store-recommendation-system/
+│
+├── data/
+│   └── amazon_data.json
+│
+├── notebooks/
+│   └── amazon_recommendation.ipynb
+│
+└──README.md
 
 ## Project Overview
 This project demonstrates an end-to-end data analysis workflow using Python.
